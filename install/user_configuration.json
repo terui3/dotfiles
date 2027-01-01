@@ -1,0 +1,90 @@
+{
+    "app_config": {
+        "audio_config": {
+            "audio": "pipewire"
+        },
+        "bluetooth_config": {
+            "enabled": true
+        },
+        "fonts_config": {
+            "fonts": [
+                "noto-fonts",
+                "noto-fonts-emoji",
+                "noto-fonts-cjk",
+                "ttf-liberation",
+                "ttf-dejavu"
+            ]
+        }
+    },
+    "archinstall_language": "English",
+    "auth_config": {},
+    "bootloader_config": {
+        "bootloader": "Grub",
+        "removable": false,
+        "uki": false
+    },
+    "custom_commands": [],
+    "firmware_optdeps": [],
+    "hostname": "m75q-tiny",
+    "kernels": [
+        "linux"
+    ],
+    "locale_config": {
+        "console_font": "default8x16",
+        "kb_layout": "jp106",
+        "sys_enc": "UTF-8",
+        "sys_lang": "en_US.UTF-8"
+    },
+    "mirror_config": {
+        "custom_repositories": [],
+        "custom_servers": [],
+        "mirror_regions": {
+            "Japan": [
+                "http://ftp.jaist.ac.jp/pub/Linux/ArchLinux/$repo/os/$arch",
+                "https://ftp.jaist.ac.jp/pub/Linux/ArchLinux/$repo/os/$arch",
+                "http://ftp.tsukuba.wide.ad.jp/Linux/archlinux/$repo/os/$arch",
+                "http://jp.mirrors.cicku.me/archlinux/$repo/os/$arch",
+                "https://jp.mirrors.cicku.me/archlinux/$repo/os/$arch",
+                "http://mirrors.cat.net/archlinux/$repo/os/$arch",
+                "https://mirrors.cat.net/archlinux/$repo/os/$arch",
+                "http://www.miraa.jp/archlinux/$repo/os/$arch",
+                "https://www.miraa.jp/archlinux/$repo/os/$arch",
+                "http://mirror.aria-on-the-planet.es/archlinux/$repo/os/$arch",
+                "https://mirror.aria-on-the-planet.es/archlinux/$repo/os/$arch",
+                "http://mirror.hashy0917.net/archlinux/$repo/os/$arch",
+                "https://mirror.hashy0917.net/archlinux/$repo/os/$arch",
+                "http://mirror.rain.ne.jp/archlinux/$repo/os/$arch",
+                "https://mirror.rain.ne.jp/archlinux/$repo/os/$arch",
+                "http://ftp.yz.yamagata-u.ac.jp/pub/linux/archlinux/$repo/os/$arch",
+                "https://ftp.yz.yamagata-u.ac.jp/pub/linux/archlinux/$repo/os/$arch"
+            ]
+        },
+        "optional_repositories": []
+    },
+    "network_config": {
+        "type": "nm"
+    },
+    "ntp": true,
+    "packages": [],
+    "pacman_config": {
+        "color": true,
+        "parallel_downloads": 5
+    },
+    "profile_config": {
+        "gfx_driver": null,
+        "greeter": null,
+        "profile": {
+            "custom_settings": {},
+            "details": [],
+            "main": "Minimal"
+        }
+    },
+    "script": null,
+    "services": [],
+    "swap": {
+        "algorithm": "zstd",
+        "enabled": true
+    },
+    "timezone": "Asia/Tokyo",
+    "version": "4.5"
+}
