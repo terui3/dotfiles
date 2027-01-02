@@ -8,11 +8,14 @@ archinstall --config-url https://raw.githubusercontent.com/terui3/dotfiles/main/
 - Hostname
 - Authentication
 
-## git と github-cli のインストール
+## git をインストールしてリポジトリを clone する
 ```shell
-sudo pacman -S git github-cli
-```
-```shell
-gh auth login
+sudo pacman -S git
 git clone https://github.com/terui3/dotfiles
+```
+
+## push する必要があれば github-cli をインストール
+```shell
+sudo pacman -S github-cli
+gh auth login
 ```

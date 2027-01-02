@@ -1,0 +1,7 @@
+# 1 行に 1 パッケージ。# 以降はコメント
+git
+github-cli
+stow
+zsh
+tmux
+neovim
